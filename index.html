@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jajjath Ali A — AI Engineer &amp; AI Automation Engineer</title>
+  <meta name="description" content="Portfolio of Jajjath Ali A — AI Engineer, AI Automation Engineer, and Founder of Agentova. Building production multi-agent systems, RAG pipelines, and workflow automations." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-200 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- 1. Sticky Navigation Bar -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-md">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="#" class="text-lg font-bold tracking-tight text-white">
+        Jajjath Ali<span class="text-emerald-400">.</span>
+      </a>
+      <nav class="hidden items-center gap-8 text-sm font-medium text-slate-300 md:flex">
+        <a href="#projects" class="transition hover:text-white">Projects</a>
+        <a href="#experience" class="transition hover:text-white">Experience</a>
+        <a href="#stack" class="transition hover:text-white">Tech Stack</a>
+        <a href="#education" class="transition hover:text-white">Education</a>
+        <a href="#contact" class="transition hover:text-white">Contact</a>
+      </nav>
+      <a href="./resume.pdf" target="_blank"
+         class="rounded-lg bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">
+        Download Resume
+      </a>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6">
+
+    <!-- 2. Hero Section -->
+    <section class="py-20 md:py-28">
+      <div class="inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-medium text-emerald-300">
+        <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+        Open to Relocation / Remote • AI Engineer &amp; Automation Roles
+      </div>
+
+      <h1 class="mt-6 max-w-4xl text-4xl font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl">
+        AI Engineer &amp; AI Automation Engineer
+        <span class="block bg-gradient-to-r from-emerald-400 to-cyan-400 bg-clip-text text-transparent">
+          Shipping Production Multi-Agent &amp; RAG Systems.
+        </span>
+      </h1>
+
+      <p class="mt-6 max-w-2xl text-base leading-relaxed text-slate-400 sm:text-lg">
+        Founder of <strong class="text-slate-200">Agentova</strong>. I design, build, and deploy production multi-agent systems, RAG pipelines, and workflow automations using Python, FastAPI, LangGraph, OpenAI Agents SDK, PostgreSQL/pgvector, and n8n—containerized and shipped via Docker, Nginx, and Cloudflare SSL.
+      </p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-4">
+        <a href="#projects"
+           class="rounded-lg bg-white px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-slate-200">
+          View Flagship Projects
+        </a>
+        <a href="./resume.pdf" target="_blank"
+           class="rounded-lg border border-slate-700 bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:border-slate-500 hover:bg-slate-800">
+          Download Resume (PDF)
+        </a>
+      </div>
+
+      <div class="mt-8 flex flex-wrap items-center gap-6 text-sm text-slate-400">
+        <a href="https://github.com/Jajjath" target="_blank" class="transition hover:text-white">GitHub &rarr;</a>
+        <a href="https://linkedin.com/in/jajjath-ali-a-2b0033271" target="_blank" class="transition hover:text-white">LinkedIn &rarr;</a>
+        <a href="https://agentova.in" target="_blank" class="transition hover:text-white">agentova.in &rarr;</a>
+        <button onclick="copyEmail()" id="copy-btn" class="cursor-pointer transition hover:text-emerald-400">
+          Copy Email (jajjathjajjath@gmail.com)
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. Quick Proof Strip -->
+    <section class="grid grid-cols-2 gap-4 border-y border-slate-800/80 py-8 md:grid-cols-4">
+      <div class="rounded-xl border border-slate-800/60 bg-slate-900/40 p-5">
+        <p class="text-2xl font-bold text-white">Multi-Agent</p>
+        <p class="mt-1 text-xs text-slate-400">LangGraph &amp; OpenAI Agents SDK</p>
+      </div>
+      <div class="rounded-xl border border-slate-800/60 bg-slate-900/40 p-5">
+        <p class="text-2xl font-bold text-emerald-400">Production Ready</p>
+        <p class="mt-1 text-xs text-slate-400">Docker, VPS, Nginx &amp; Cloudflare SSL</p>
+      </div>
+      <div class="rounded-xl border border-slate-800/60 bg-slate-900/40 p-5">
+        <p class="text-2xl font-bold text-white">RAG &amp; Vector DBs</p>
+        <p class="mt-1 text-xs text-slate-400">pgvector, Pinecone &amp; Supabase RLS</p>
+      </div>
+      <div class="rounded-xl border border-slate-800/60 bg-slate-900/40 p-5">
+        <p class="text-2xl font-bold text-white">Tested Systems</p>
+        <p class="mt-1 text-xs text-slate-400">Pytest, TestClient &amp; RAG Evals</p>
+      </div>
+    </section>
+
+    <!-- 4. Selected AI Projects -->
+    <section id="projects" class="py-20">
+      <div class="mb-12">
+        <h2 class="text-3xl font-bold tracking-tight text-white">Selected AI Projects</h2>
+        <p class="mt-2 text-slate-400">Production-focused multi-agent backends, RAG pipelines, and workflow automations.</p>
+      </div>
+
+      <div class="space-y-8">
+
+        <!-- Project 1: Agentova Sales Automation -->
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:border-slate-700 md:p-8">
+          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-start">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Project 01 • Multi-Agent Sales Backend</span>
+              <h3 class="mt-1 text-2xl font-bold text-white">Agentova Sales Automation</h3>
+              <p class="mt-1 text-sm text-slate-400">Modular multi-agent sales backend for lead qualification, research, CRM sync, and human-supervised email delivery.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://github.com/Jajjath/agentova-sales-automation" target="_blank" class="rounded-lg border border-slate-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">GitHub Repo &rarr;</a>
+            </div>
+          </div>
+
+          <div class="mt-6 grid gap-4 md:grid-cols-3">
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-slate-400">Architecture</p>
+              <p class="mt-1.5 text-sm text-slate-300">Separates API handling, specialized agents (lead qualification, scoring, research, enquiry intake, CRM, follow-up, email delivery), business services, and stateful LangGraph orchestration.</p>
+            </div>
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-emerald-400">Reliability &amp; Security</p>
+              <p class="mt-1.5 text-sm text-slate-300">Implements API key auth, tenant-aware access controls, request validation, rate limiting, duplicate-operation prevention, retry/recovery, and human-approval support.</p>
+            </div>
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-cyan-400">Automated Testing</p>
+              <p class="mt-1.5 text-sm text-slate-300">Verified with Pytest and FastAPI TestClient covering authentication, tenant isolation, lead scoring, workflow routing, failure handling, email retries, and CRM concurrency.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Python</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">FastAPI</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">LangGraph</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Supabase</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">PostgreSQL</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Pydantic</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Pytest</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">FastAPI TestClient</span>
+          </div>
+        </article>
+
+        <!-- Project 2: AI E-Commerce Customer Support Automation -->
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:border-slate-700 md:p-8">
+          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-start">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Project 02 • RAG Email Support Workflow</span>
+              <h3 class="mt-1 text-2xl font-bold text-white">AI E-Commerce Customer Support Automation</h3>
+              <p class="mt-1 text-sm text-slate-400">End-to-end AI email triage, department routing, and grounded FAQ response system for e-commerce operations.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://github.com/Jajjath/Customer_Support-Automation_V2" target="_blank" class="rounded-lg border border-slate-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">GitHub Repo &rarr;</a>
+            </div>
+          </div>
+
+          <div class="mt-6 grid gap-4 md:grid-cols-3">
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-slate-400">Intent &amp; Routing</p>
+              <p class="mt-1.5 text-sm text-slate-300">Ingests inbound customer messages via Gmail API, classifies intent with Google Gemini, and routes requests to Customer Support, Finance, Shipping, and Technical Support agents.</p>
+            </div>
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-emerald-400">Grounded RAG</p>
+              <p class="mt-1.5 text-sm text-slate-300">Integrates RAG-based FAQ retrieval using Pinecone and Supabase/PostgreSQL to pull conversation history and knowledge-base answers for accurate email replies.</p>
+            </div>
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-cyan-400">Escalation &amp; Visibility</p>
+              <p class="mt-1.5 text-sm text-slate-300">Automates ticket creation when human escalation is needed and triggers customer and internal team notifications to maintain full visibility.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">n8n</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Google Gemini</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">RAG</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Pinecone</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Supabase</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">PostgreSQL</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Gmail API</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">JavaScript</span>
+          </div>
+        </article>
+
+        <!-- Project 3: RAG Knowledge Assistant -->
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/50 p-6 transition hover:border-slate-700 md:p-8">
+          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-start">
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Project 03 • Production RAG Agent</span>
+              <h3 class="mt-1 text-2xl font-bold text-white">RAG Knowledge Assistant — Production AI Agent</h3>
+              <p class="mt-1 text-sm text-slate-400">Evaluated, hallucination-protected RAG API containerized with Docker, pgvector, Nginx, and Cloudflare SSL.</p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+              <a href="https://github.com/Jajjath/rag-knowledge-assistant" target="_blank" class="rounded-lg border border-slate-700 px-4 py-2 text-xs font-semibold text-white transition hover:bg-slate-800">GitHub Repo &rarr;</a>
+            </div>
+          </div>
+
+          <div class="mt-6 grid gap-4 md:grid-cols-3">
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-slate-400">Retrieval Pipeline</p>
+              <p class="mt-1.5 text-sm text-slate-300">Query rewriting, vector similarity retrieval via PostgreSQL/pgvector, relevance filtering, reranking, grounded generation, and source attribution.</p>
+            </div>
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-emerald-400">Hallucination Guard &amp; Evals</p>
+              <p class="mt-1.5 text-sm text-slate-300">Explicit fallback refusal when context is unavailable. Validated via structured evaluation checking chunk relevance, source attribution, and out-of-domain refusal accuracy.</p>
+            </div>
+            <div class="rounded-xl bg-slate-950/60 p-4">
+              <p class="text-xs font-semibold uppercase text-cyan-400">Production Deployment</p>
+              <p class="mt-1.5 text-sm text-slate-300">Containerized with Docker and deployed on a VPS with PostgreSQL/pgvector, Nginx reverse proxy, and Cloudflare SSL.</p>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">OpenAI Agents SDK</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Gemini Embeddings</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">OpenRouter</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">FastAPI</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">PostgreSQL / pgvector</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Docker</span>
+            <span class="rounded-md bg-slate-800 px-2.5 py-1 text-xs text-slate-300">Nginx</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 5. Experience -->
+    <section id="experience" class="border-t border-slate-800/80 py-20">
+      <h2 class="text-3xl font-bold tracking-tight text-white">Experience</h2>
+      <div class="mt-8 rounded-2xl border border-slate-800 bg-slate-900/40 p-6 md:p-8">
+        <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+          <div>
+            <h3 class="text-xl font-bold text-white">Founder &amp; AI Automation Engineer — Agentova</h3>
+            <p class="text-sm text-emerald-400">Tiruppur, Tamil Nadu, India • <a href="https://agentova.in" target="_blank" class="underline hover:text-emerald-300">agentova.in</a></p>
+          </div>
+          <span class="text-sm font-medium text-slate-400">Jul 2026 – Present</span>
+        </div>
+        <ul class="mt-6 space-y-3 text-sm leading-relaxed text-slate-300">
+          <li class="flex items-start gap-2.5"><span class="text-emerald-400">&#9656;</span> Design, build, and deploy AI agent and workflow automation systems for D2C and SME use cases, including customer support, email triage, lead qualification, and CRM automation.</li>
+          <li class="flex items-start gap-2.5"><span class="text-emerald-400">&#9656;</span> Own the end-to-end delivery lifecycle: workflow discovery, architecture design, implementation, deployment, and client-facing demonstrations.</li>
+          <li class="flex items-start gap-2.5"><span class="text-emerald-400">&#9656;</span> Standardized on n8n for workflow orchestration paired with LangGraph Python microservices for complex, stateful agent logic after evaluating n8n, Flowise, CrewAI, LangGraph, and Dify.</li>
+          <li class="flex items-start gap-2.5"><span class="text-emerald-400">&#9656;</span> Built client-facing demo products (real-estate lead dashboard, D2C skincare support workflow, unified inbox, and support chat widget) and conducted outreach to verified Tamil Nadu D2C fashion brands.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 6. Technical Skills -->
+    <section id="stack" class="border-t border-slate-800/80 py-20">
+      <h2 class="text-3xl font-bold tracking-tight text-white">Technical Skills</h2>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-emerald-400">AI &amp; LLM</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">LLM APIs (Gemini 2.5 Flash, OpenAI GPT, Claude, OpenRouter), Prompt Engineering, Structured Outputs, Function Calling, Embeddings, RAG, Vector Search, Reranking</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-emerald-400">AI Agents</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">LangGraph, OpenAI Agents SDK, Multi-Agent Orchestration, Agent Routing &amp; Handoffs, Tool Calling, Human-in-the-Loop Workflows</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Backend &amp; Databases</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">FastAPI, Flask, Pydantic, PostgreSQL, pgvector, Pinecone, Supabase (Row Level Security), SQLite, MySQL, WebSockets</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Automation &amp; Integrations</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">n8n, REST APIs, Webhooks, Gmail API, Slack, Jira, HubSpot, GitHub, Twilio</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-emerald-400">DevOps &amp; Testing</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">Docker, VPS Deployment, Nginx, Cloudflare SSL, Git, GitHub, Postman, Pytest, FastAPI TestClient</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-5">
+          <h3 class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Programming &amp; Frontend</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">Python, SQL, JavaScript, React, HTML, CSS</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Education & Languages -->
+    <section id="education" class="border-t border-slate-800/80 py-20">
+      <h2 class="text-3xl font-bold tracking-tight text-white">Education &amp; Languages</h2>
+      <div class="mt-8 grid gap-6 md:grid-cols-2">
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-6">
+          <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400">2025 – Present</p>
+          <h3 class="mt-1 text-lg font-bold text-white">M.Sc. Computer Science (Pursuing)</h3>
+          <p class="mt-1 text-sm text-slate-400">Bharathiar University, Government Arts College, Udumalpet</p>
+        </div>
+        <div class="rounded-xl border border-slate-800 bg-slate-900/40 p-6">
+          <p class="text-xs font-semibold uppercase tracking-wider text-emerald-400">2022 – 2025 • CGPA: 7.0</p>
+          <h3 class="mt-1 text-lg font-bold text-white">B.Sc. Computer Science</h3>
+          <p class="mt-1 text-sm text-slate-400">Bharathiar University, Coimbatore</p>
+        </div>
+      </div>
+      <p class="mt-6 text-sm text-slate-400"><strong class="text-slate-200">Languages:</strong> Tamil, English</p>
+    </section>
+
+    <!-- 8. Contact Footer -->
+    <section id="contact" class="border-t border-slate-800/80 py-20 text-center">
+      <h2 class="text-3xl font-bold tracking-tight text-white">Let's Build Something Reliable</h2>
+      <p class="mx-auto mt-3 max-w-xl text-slate-400">
+        Open to AI Engineer / AI Automation Engineer roles (Relocation or Remote) and B2B workflow automation projects.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-4">
+        <a href="mailto:jajjathjajjath@gmail.com" class="rounded-lg bg-emerald-500 px-6 py-3 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400">
+          Email Me
+        </a>
+        <a href="tel:+916369585812" class="rounded-lg border border-slate-700 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
+          +91 63695 85812
+        </a>
+        <a href="https://linkedin.com/in/jajjath-ali-a-2b0033271" target="_blank" class="rounded-lg border border-slate-700 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
+          LinkedIn
+        </a>
+        <a href="https://github.com/Jajjath" target="_blank" class="rounded-lg border border-slate-700 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800">
+          GitHub
+        </a>
+      </div>
+      <p class="mt-12 text-xs text-slate-500">&copy; 2026 Jajjath Ali A • Tiruppur, Tamil Nadu, India • Hosted on GitHub Pages</p>
+    </section>
+
+  </main>
+
+  <script>
+    function copyEmail() {
+      navigator.clipboard.writeText("jajjathjajjath@gmail.com");
+      const btn = document.getElementById("copy-btn");
+      btn.textContent = "Email Copied!";
+      setTimeout(() => { btn.textContent = "Copy Email (jajjathjajjath@gmail.com)"; }, 2000);
+    }
+  </script>
+</body>
+</html>
